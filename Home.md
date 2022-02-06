@@ -4,7 +4,9 @@
 
 Due to several scanlations servers being nuked by discord, we are now moving the distribution here to GitHub
 
-Chapters can be found here: https://cubari.moe/read/gist/cmF3L1JhaWQtWi9kcnN0b25lL21haW4vZHJzdG9uZS5qc29u/ 
+Latest chapter: https://cubari.moe/read/gist/cmF3L1JhaWQtWi9kcnN0b25lL21haW4vZHJzdG9uZS5qc29u/228/1/ 
+
+Other chapters can be found here: https://cubari.moe/read/gist/cmF3L1JhaWQtWi9kcnN0b25lL21haW4vZHJzdG9uZS5qc29u/ 
 
 Take in account that this is a **_fan-translation_**, for a better experience, read the official release here: https://mangaplus.shueisha.co.jp/titles/100010
 
